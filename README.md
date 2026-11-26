@@ -77,7 +77,7 @@ In Claude Code, type `/unslop` with what you want, or `/unslop:unslop` if anothe
 
 It audits the screen and proposes a direction before it edits anything, so you can steer it early. If the screen is already good, it tells you so and suggests a few small refinements instead of redesigning it.
 
-## What it does
+## WHAT IT DOES
 
 - **Audit.** Lists every sign of slop with where it lives.
 - **Direction.** Character, world, the one or two moments that carry the color, and a signature detail, all taken from your product.
